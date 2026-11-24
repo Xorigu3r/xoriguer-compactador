@@ -13,7 +13,7 @@ ARREL = Path(__file__).resolve().parent.parent
 WWW = ARREL / 'www'
 ICONS = WWW / 'icons'
 ASSETS = ARREL / 'assets'
-sys.path.insert(0, str(Path('C:/Users/Xorigu3r/Documents/LOGOS-XORIGUER/_eines')))
+sys.path.insert(0, str(Path('D:/Projectes Xoriguer/LOGOS-XORIGUER/_eines')))
 import marca  # noqa: E402
 
 FONS_A = (36, 52, 74, 255)    # #24344A
