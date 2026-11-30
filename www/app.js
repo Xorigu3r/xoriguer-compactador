@@ -2,7 +2,7 @@
  * Textos: en català aquí; les traduccions són a traduccions.js (la clau és el text català exacte). */
 'use strict';
 (function () {
-  const VERSIO = '1.0.1';
+  const VERSIO = '1.0.2';
   const $ = (s) => document.querySelector(s);
   const T_ = (s, v) => I18N.t(s, v);
   const natiu = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
